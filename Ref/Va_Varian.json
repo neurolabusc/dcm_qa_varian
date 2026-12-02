@@ -1,0 +1,25 @@
+{
+	"Modality": "RTDOSE",
+	"Manufacturer": "Varian",
+	"ManufacturersModelName": "ARIA RadOnc",
+	"InstitutionalDepartmentName": "None",
+	"DeviceSerialNumber": "0",
+	"BodyPart": "ABDOMEN",
+	"SoftwareVersions": "13.6.30",
+	"StudyDescription": "PANCREAS",
+	"SeriesDescription": "Eclipse Doses",
+	"ProtocolName": "Eclipse Doses",
+	"DeidentificationMethod": ["Per DICOM PS 3.15 AnnexE. Details in 0012,0064"],
+	"SeriesNumber": 114,
+	"Units": "GY",
+	"SpacingBetweenSlices": 2.5,
+	"ImageOrientationPatientDICOM": [
+		1,
+		0,
+		0,
+		0,
+		1,
+		0	],
+	"ConversionSoftware": "dcm2niix",
+	"ConversionSoftwareVersion": "v1.0.20261202"
+}
